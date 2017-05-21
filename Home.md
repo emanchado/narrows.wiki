@@ -10,3 +10,5 @@ Welcome to the NARROWS wiki!
 # Demo notes
 
 Samuel's message: "I think we should definitely go north. I have the impression the kidnappers are trying to reach the border and cross it."
+
+Elam's action: "I don't have any better ideas, so I trust Samuel and go with his plan. I make sure we have at least a gun, a compass, binoculars and a rope. Plus whatever else Samuel thinks might be useful close to the border."
