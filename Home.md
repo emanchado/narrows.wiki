@@ -2,7 +2,6 @@ Welcome to the NARROWS wiki!
 
 # TODO
 
-* Can't create admin users in one step
 * Delete characters from a narration?
 * Allow narrators to update which player plays a character
 * Allow narrators to reset character tokens (in case they get "compromised")
