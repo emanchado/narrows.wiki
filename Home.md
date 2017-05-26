@@ -3,7 +3,6 @@ Welcome to the NARROWS wiki!
 # TODO
 
 * Make chapter previews clearer
-* Split the awkward "Add files" button in "Add background image" and "Add soundtrack"
 * Delete characters from a narration?
 * Allow narrators to update which player plays a character
 * Allow narrators to reset character tokens (in case they get "compromised")
