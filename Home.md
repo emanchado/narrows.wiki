@@ -2,7 +2,7 @@ Welcome to the NARROWS wiki!
 
 # TODO
 
-* Make it possible to mark blockquotes as private! `{"type":"blockquote","content":[{"type":"paragraph","content":[{"type":"text","marks":[{"type":"mention","attrs":{"mentionTargets":[{"id":15,"name":"Fithian Finch","token":"e3e772fd-a311-49c9-ab0c-ff76f936c3f4"}]}}],"text":"Six of the..."}]}]}`
+* Make it possible to mark blockquotes as private! `{"type":"blockquote","content":[{"type":"paragraph","content":[{"type":"text","marks":[{"type":"mention","attrs":{"mentionTargets":[{"id":15,"name":"Fithian Finch","token":"e3e772fd-a311-49c9-ab0c-..."}]}}],"text":"Six of the..."}]}]}`
 * Fix problem with audio with mobile Blink
 * Show an upload spinner when uploading new media
 * Show proper quotes in titles and such
