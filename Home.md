@@ -2,6 +2,7 @@ Welcome to the NARROWS wiki!
 
 # TODO
 
+* Make it possible to mark blockquotes as private!
 * Fix problem with audio with mobile Blink
 * Show an upload spinner when uploading new media
 * Show proper quotes in titles and such
