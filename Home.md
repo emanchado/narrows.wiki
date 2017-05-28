@@ -6,7 +6,6 @@ Welcome to the NARROWS wiki!
 * Allow narrators to update which player plays a character
 * Allow narrators to reset character tokens (in case they get "compromised")
 * Allow narrators to mark narrations as abandoned (as opposed to finished)
-* Consider not allowing players to submit actions to a chapter which is not the latest published
 
 # Demo notes
 
