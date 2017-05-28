@@ -2,6 +2,7 @@ Welcome to the NARROWS wiki!
 
 # TODO
 
+* Oh, FFS, fix the tests
 * Make it possible to mark blockquotes as private! `{"type":"blockquote","content":[{"type":"paragraph","content":[{"type":"text","marks":[{"type":"mention","attrs":{"mentionTargets":[{"id":15,"name":"Fithian Finch","token":"e3e772fd-a311-49c9-ab0c-..."}]}}],"text":"Six of the..."}]}]}`
 * Fix problem with audio with mobile Blink
 * Show an upload spinner when uploading new media
