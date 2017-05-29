@@ -2,10 +2,10 @@ Welcome to the NARROWS wiki!
 
 # TODO
 
-* Oh, FFS, fix the tests
-* Make it possible to mark blockquotes as private! `{"type":"blockquote","content":[{"type":"paragraph","content":[{"type":"text","marks":[{"type":"mention","attrs":{"mentionTargets":[{"id":15,"name":"Fithian Finch","token":"e3e772fd-a311-49c9-ab0c-..."}]}}],"text":"Six of the..."}]}]}`
 * Fix problem with audio with mobile Blink
 * Show an upload spinner when uploading new media
+* Fix issues when a chapter doesn't have audio or background image
+* Default audio and background image for a narration?
 * Show proper quotes in titles and such
 * Delete characters from a narration?
 * Allow narrators to update which player plays a character
