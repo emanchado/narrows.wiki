@@ -4,7 +4,7 @@ Welcome to the NARROWS wiki!
 
 * ~Fix problem with audio with mobile Blink~ (test!)
 * ~Show an upload spinner when uploading new media~
-* Fix issues when a chapter doesn't have audio or background image
+* ~Fix issues when a chapter doesn't have audio or background image~
 * Let people change their own passwords!
 * Default audio and background image for a narration?
 * Show proper quotes in titles and such
