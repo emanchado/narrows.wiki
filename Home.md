@@ -2,7 +2,6 @@ Welcome to the NARROWS wiki!
 
 # TODO
 
-* Let people log out!
 * Let people change their own passwords!
 * Default audio and background image for a narration?
 * Show proper quotes in titles and such
