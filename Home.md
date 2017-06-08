@@ -2,6 +2,7 @@ Welcome to the NARROWS wiki!
 
 # TODO
 
+* Add system to recover lost password
 * Default audio and background image for a narration?
 * Show proper quotes in titles and such
 * Delete characters from a narration?
