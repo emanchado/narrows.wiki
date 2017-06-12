@@ -3,6 +3,7 @@ Welcome to the NARROWS wiki!
 # TODO
 
 * Fix subjects in message notification e-mails, and possibly drop the narrator from the recipients
+* Fix sending messages as a narrator
 * Default audio and background image for a narration?
 * Show proper quotes in titles and such
 * Delete characters from a narration?
