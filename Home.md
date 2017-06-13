@@ -2,8 +2,7 @@ Welcome to the NARROWS wiki!
 
 # TODO
 
-* Fix subjects in message notification e-mails, and possibly drop the narrator from the recipients
-* Fix sending messages as a narrator
+* Fix sending messages as a narrator (jumping cursor)
 * Fix _mentioned_ images in control panel previews!
 * Default audio and background image for a narration?
 * Show proper quotes in titles and such
