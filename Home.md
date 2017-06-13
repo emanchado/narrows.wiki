@@ -2,6 +2,7 @@ Welcome to the NARROWS wiki!
 
 # TODO
 
+* Add small guide/help to write actions
 * Fix sending messages as a narrator (jumping cursor)
 * Fix _mentioned_ images in control panel previews!
 * Default audio and background image for a narration?
