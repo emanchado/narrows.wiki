@@ -2,11 +2,10 @@ Welcome to the NARROWS wiki!
 
 # TODO
 
-* Add small guide/help to write actions
+* Show proper apostrophes in titles
 * Fix sending messages as a narrator (jumping cursor)
 * Fix _mentioned_ images in control panel previews!
 * Default audio and background image for a narration?
-* Show proper quotes in titles and such
 * Delete characters from a narration?
 * Allow narrators to update which player plays a character
 * Allow narrators to reset character tokens (in case they get "compromised")
