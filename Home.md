@@ -2,7 +2,7 @@ Welcome to the NARROWS wiki!
 
 # TODO
 
-* Fix _mentioned_ images in control panel previews!
+* Try to get color codes in _mentioned_ images: it would be fixed by making `span.mention` an `inline-block` element, but then the regular text mentions get screwed up. If only there was a way to tell if there's an image inside the span...
 * Default audio and background image for a narration?
 * Delete characters from a narration?
 * Show proper apostrophes in titles
