@@ -2,6 +2,7 @@ Welcome to the NARROWS wiki!
 
 # TODO
 
+* Give feedback when sending a message, don't let it send twice
 * Default audio and background image for a narration?
 * Delete characters from a narration?
 * ~Show proper apostrophes in titles~ Too messy to implement in Elm, probably, and not worth implementing in JS
