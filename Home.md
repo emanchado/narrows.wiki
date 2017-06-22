@@ -2,6 +2,7 @@ Welcome to the NARROWS wiki!
 
 # TODO
 
+* Add special cursor (help or hand) to the (i) icon besides the "Action" title
 * Check if the error with empty paragraphs is because of the mention filtering
 * Maybe private text should have the pointer cursor
 * Not possible to mark private text when creating a chapter (before saving)
