@@ -2,6 +2,8 @@ Welcome to the NARROWS wiki!
 
 # TODO
 
+* Maybe private text should have the pointer cursor
+* Not possible to mark private text when creating a chapter (before saving)
 * Give feedback when sending a message, don't let it send twice
 * Default audio and background image for a narration?
 * Delete characters from a narration?
